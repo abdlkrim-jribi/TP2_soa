@@ -1,0 +1,5 @@
+service\Calculatrice.class
+client\CalculatriceClient.class
+com\tp\soa\App.class
+service\ICalculatrice.class
+serveur\ServeurJWS.class
